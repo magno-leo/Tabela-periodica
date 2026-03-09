@@ -1,0 +1,345 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    color: white;
+}
+body{
+    background-color: black;
+}
+#section-titulo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    width: 100%;
+    font-family: "Oswald", sans-serif;
+    font-size: larger;
+    padding: 60px 0px;
+}
+table{
+    height: 100vh;
+    width: 100%;
+    padding:0px 5%;
+    margin: 20px 0px;
+}
+td{
+    height: 11%;
+    width: 5%;
+}
+a{
+    text-decoration: none;
+}
+.container-elemento{
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+    border-radius: 20px;
+    padding: 5%;
+    overflow: hidden;
+    justify-content: center;
+    align-items: center;
+    scale: 1;
+    transition: scale 0.5s ease;
+    position: relative;
+    z-index: 0;
+}
+
+.container-numero-atomico{
+    opacity: 0;
+    width: 100%;
+    transition: opacity 0.5s ease;
+}
+.container-simbolo-elemento{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.container-nome-massa{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    flex: 1;
+    transition: opacity 0.5s ease;
+}
+
+.container-espaco{
+    background-color: rgba(0,0, 0, 0)
+}
+
+.container-elemento:hover{
+    scale: 1.2;
+    z-index: 1;
+}
+.container-elemento:hover .container-nome-massa{
+    opacity: 1;
+}
+.container-elemento:hover .container-numero-atomico{
+    opacity: 1;
+}
+
+.hidrogenio:hover{
+    background-color: orangered;
+    box-shadow: 
+    0px 0px 1px 2px orangered,         
+    0px 0px 2px 4px orangered,        
+    0px 0px 3px 6px orangered;
+}
+/*metais-alcalinos*/
+.metais-alcalinos{
+    border: 1px solid red;
+}
+
+.metais-alcalinos:hover{
+    background-color: red;
+    box-shadow: 
+    0px 0px 1px 2px red,         
+    0px 0px 2px 4px red,        
+    0px 0px 3px 6px red;
+}
+/*metais-alcalinos-terrosos*/
+.metais-alcalino-terrosos{
+    border: 1px solid goldenrod;
+}
+
+.metais-alcalino-terrosos:hover{
+    background-color: goldenrod;
+    box-shadow: 
+    0px 0px 1px 2px goldenrod,         
+    0px 0px 2px 4px goldenrod,        
+    0px 0px 3px 6px goldenrod;
+}
+/*metais-de-transicao*/
+.metais-de-transicao{
+    border: 1px solid limegreen;
+}
+
+.metais-de-transicao:hover{
+    background-color: limegreen;
+    box-shadow: 
+    0px 0px 1px 2px limegreen,         
+    0px 0px 2px 4px limegreen,        
+    0px 0px 3px 6px limegreen;
+}
+/*outros-metais*/
+.outros-metais{
+    border: 1px solid #B75BEA;
+}
+
+.outros-metais:hover{
+    background-color: #B75BEA;
+    box-shadow: 
+    0px 0px 1px 2px #B75BEA,         
+    0px 0px 2px 4px #B75BEA,        
+    0px 0px 3px 6px #B75BEA;
+}
+/*semimetais*/
+.semimetais{
+    border: 1px solid gray;
+}
+
+.semimetais:hover{
+    background-color: gray;
+    box-shadow: 
+    0px 0px 1px 2px gray,         
+    0px 0px 2px 4px gray,        
+    0px 0px 3px 6px gray;
+}
+/*ametais*/
+.ametais{
+    border: 1px solid orangered;
+}
+
+.ametais:hover{
+    background-color: orangered;
+    box-shadow: 
+    0px 0px 1px 2px orangered,         
+    0px 0px 2px 4px orangered,        
+    0px 0px 3px 6px orangered;
+}
+/*halogenios*/
+.halogenios{
+    border: 1px solid palevioletred;
+}
+
+.halogenios:hover{
+    background-color: palevioletred;
+    box-shadow: 
+    0px 0px 1px 2px palevioletred,         
+    0px 0px 2px 4px palevioletred,        
+    0px 0px 3px 6px palevioletred;
+}
+/*gases-nobres*/
+.gases-nobres{
+    border: 1px solid purple;
+}
+
+.gases-nobres:hover{
+    background-color: purple;
+    box-shadow: 
+    0px 0px 1px 2px purple,         
+    0px 0px 2px 4px purple,        
+    0px 0px 3px 6px purple;
+}
+/*lactanideos*/
+.latanideos{
+    border: 1px solid blue;
+}
+
+.latanideos:hover{
+    background-color: blue;
+    box-shadow: 
+    0px 0px 1px 2px blue,         
+    0px 0px 2px 4px blue,        
+    0px 0px 3px 6px blue;
+}
+/*actinideos*/
+.actinideos{
+    border: 1px solid cadetblue;
+}
+
+.actinideos:hover{
+    background-color: cadetblue;
+    box-shadow: 
+    0px 0px 1px 2px cadetblue,         
+    0px 0px 2px 4px cadetblue,        
+    0px 0px 3px 6px cadetblue;
+}
+#section-legenda{
+    padding: 5% 10%;
+}
+#container-legenda-elementos{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    height: 100%;
+    width: 100%;
+    align-items: center;
+    border: 2px solid white;
+    column-gap: 20px;
+    row-gap: 20px;
+    padding: 5% 10%;
+    font-family: "Oswald", sans-serif;
+    border-radius: 20px;
+    animation: borda-colorida 8s linear infinite;
+}
+.container-legenda{
+    display: flex;
+    height: auto;
+    width: 100%;
+    color: white;
+    align-items: center;
+}
+
+.container-cor-legenda{
+    display: flex;
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    align-items: center;
+    scale: 1;
+    transition: scale,box-shadow 0.5s ease;
+    position: relative;
+    z-index: 0;
+    margin-right: 10px;
+}
+.container-legenda:hover #cor-legenda-metais-alcalinos{
+    scale: 1.1;
+    background-color: red;
+    box-shadow: 
+    0px 0px 1px 2px red,         
+    0px 0px 2px 4px red,        
+    0px 0px 3px 6px red;
+}
+.container-legenda:hover #cor-legenda-metais-alcalino-terrosos{
+    scale: 1.1;
+    background-color: goldenrod;
+    box-shadow: 
+    0px 0px 1px 2px goldenrod,         
+    0px 0px 2px 4px goldenrod,        
+    0px 0px 3px 6px goldenrod;
+}
+.container-legenda:hover #cor-legenda-semimetais{
+    scale: 1.1;
+    background-color: gray;
+    box-shadow: 
+    0px 0px 1px 2px gray,         
+    0px 0px 2px 4px gray,        
+    0px 0px 3px 6px gray;
+}
+.container-legenda:hover #cor-legenda-outros-metais{
+    scale: 1.1;
+    background-color: #B75BEA;
+    box-shadow: 
+    0px 0px 1px 2px #B75BEA,         
+    0px 0px 2px 4px #B75BEA,        
+    0px 0px 3px 6px #B75BEA;
+}
+.container-legenda:hover #cor-legenda-halogênios{
+    scale: 1.1;
+    background-color: palevioletred;
+    box-shadow: 
+    0px 0px 1px 2px palevioletred,         
+    0px 0px 2px 4px palevioletred,        
+    0px 0px 3px 6px palevioletred;
+}
+.container-legenda:hover #cor-legenda-gases-nobres{
+    scale:	1.1;
+	background-color: purple;
+	box-shadow:
+    0px 0px 1px 2px purple,
+    0px 0px 2px 4px purple,
+    0px 0px 3px 6px purple;
+}
+.container-legenda:hover #cor-legenda-lantanideos{
+	scale:	1.1;
+	background-color: blue;
+	box-shadow:
+    0px 0px 1px 2px blue,         
+    0px 0px 2px 4px blue,        
+    0px 0px 3px 6px blue;
+}
+.container-legenda:nth-child(9){
+    grid-column-start: 2;
+}
+.container-legenda:hover #cor-legenda-actinideos{
+    scale:	1.1;
+    background-color: cadetblue;
+    box-shadow:
+    0px 0px 1px 2px cadetblue,         
+    0px 0px 2px 4px cadetblue,        
+    0px 0px 3px 6px cadetblue;
+}
+.container-legenda:hover #cor-legenda-ametais{
+    scale:	1.1;
+    background-color: orangered;
+    box-shadow:
+    0px 0px 1px 2px orangered,         
+    0px 0px 2px 4px orangered,        
+    0px 0px 3px 6px orangered;
+}
+.container-legenda:hover #cor-legenda-metais-de-transicao{
+    scale:	1.1;
+    background-color: limegreen;
+    box-shadow:
+    0px 0px 1px 2px limegreen,         
+    0px 0px 2px 4px limegreen,        
+    0px 0px 3px 6px limegreen;
+}
+@keyframes borda-colorida{
+    0%{border-color: orangered;}
+    10%{border-color: red;}
+    20%{border-color: goldenrod;}
+    30%{border-color: limegreen;}
+    40%{border-color: #B75BEA;}
+    50%{border-color: gray;}
+    60%{border-color: palevioletred;}
+    70%{border-color: purple;}
+    80%{border-color: blue;}
+    90%{border-color: cadetblue;}
+    100%{border-color: red;}
+}
